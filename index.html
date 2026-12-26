@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>KrabeTT</title>
+  <meta name="description" content="Die offizielle KrabeTT-Informationsseite.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="KrabeTT Startseite">KrabeTT</a>
+      <p class="tagline">Informationen · Videos · Projekte</p>
+    </header>
+
+    <nav class="tabs-wrap" aria-label="Hauptnavigation">
+      <div class="tabs" role="tablist" aria-label="KrabeTT Bereiche">
+        <button class="tab active" id="tab-youtube" role="tab" aria-selected="true" aria-controls="panel-youtube" data-tab="youtube">YouTube</button>
+        <button class="tab" id="tab-buildings" role="tab" aria-selected="false" aria-controls="panel-buildings" data-tab="buildings">Buildings</button>
+        <button class="tab" id="tab-editing" role="tab" aria-selected="false" aria-controls="panel-editing" data-tab="editing">Editing</button>
+      </div>
+      <!-- Verdeckt die obere Hälfte der Tabs; die Trennlinie liegt genau in der Mitte. -->
+      <div class="tab-mask" aria-hidden="true"></div>
+    </nav>
+
+    <section class="panel active" id="panel-youtube" role="tabpanel" aria-labelledby="tab-youtube">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">VIDEOS & UPLOADS</p>
+          <h1>YouTube</h1>
+        </div>
+        <a class="channel-link" href="https://www.youtube.com/@KrabeTT" target="_blank" rel="noopener noreferrer">Kanal ansehen <span aria-hidden="true">↗</span></a>
+      </div>
+      <div id="video-grid" class="video-grid" aria-live="polite">
+        <p class="status">Videos werden geladen …</p>
+      </div>
+      <p class="feed-note" id="feed-note">Die neuesten öffentlichen Videos von KrabeTT.</p>
+    </section>
+
+    <section class="panel" id="panel-buildings" role="tabpanel" aria-labelledby="tab-buildings" hidden>
+      <p class="eyebrow">PROJEKTE</p>
+      <h1>Buildings</h1>
+      <div class="empty-card">
+        <span class="empty-icon">▦</span>
+        <h2>Buildings</h2>
+        <p>Hier können später Bilder, Infos und Vorstellungen deiner Builds stehen.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-editing" role="tabpanel" aria-labelledby="tab-editing" hidden>
+      <p class="eyebrow">KREATIVE ARBEIT</p>
+      <h1>Editing</h1>
+      <div class="empty-card">
+        <span class="empty-icon">✳</span>
+        <h2>Editing</h2>
+        <p>Hier kannst du später deine Editing-Arbeiten, Beispiele und Informationen zeigen.</p>
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> KrabeTT</footer>
+  </main>
+</body>
+</html>
